@@ -1,0 +1,14 @@
+interface:
+  display_name: Recreate Video References
+  short_description: Match a source video scene by scene
+  default_prompt: Use $recreate-video-reference to recreate this clip from its reference
+    as closely as possible.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
